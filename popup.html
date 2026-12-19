@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h3 class="popup-title">Personal IG Archiver</h3>
+
+  <section class="box box-posts">
+    <h4 class="section-subtitle">Posts/Tagged/Reels   <br>  Go to posts/reels/tagged page &amp; press button  </br> </h4>
+    <label>
+      Scroll/step <br> delay (sec) </br>
+      <input type="number" id="delay" min="2" max="15" value="3" />
+      MaxPosts<br> (0 = all) </br>
+    <input type="number" id="maxPosts" min="0" max="5000" value="3" />
+    </label>
+    <div class="box-mode" role="group" aria-label="Download mode">
+      <label><input type="checkbox" class="mode-checkbox" id="modePosts" value="posts" /> Posts</label>
+      <label><input type="checkbox" class="mode-checkbox" id="modeReels" value="reels" /> Reels</label>
+      <label><input type="checkbox" class="mode-checkbox" id="modeAll" value="all" checked /> All</label>
+    </div>
+    <button id="startBtn" class="btn">DL Posts/Reels/Tagged</button> <button id="stopBtn" class="btn" disabled>Stop</button>
+    <div id="status" class="status-text">Idle. Open an Instagram profile first.</div>
+  </section>
+
+    <div class="columns-2">
+    <section class="box box-highlights">
+      <h4 class="section-subtitle">Highlights</h4>
+      <label>
+        Delay (sec):
+        <input type="number" id="hlDelay" min="1" max="15" value="3" />
+      </label>
+      <label>
+        Max items <br> (0 = all) </br>
+        <input type="number" id="hlMax" min="0" max="5000" value="0" />
+      </label>
+      <button id="hlStartBtn" class="btn">DL highlights</button>
+      <button id="hlStopBtn" class="btn" disabled>Stop highlights</button>
+      <div id="hlStatus" class="status-text">Click to a highlight &amp; press DL. All hs wll be scrolled</div>
+    </section>
+
+    <section class="box box-stories">
+      <h4 class="section-subtitle">Stories</h4>
+      <label>
+        Delay (s):
+        <input id="stDelay" type="number" min="1" value="3" />
+      </label>
+      <label>
+        Max items:
+        <input id="stMax" type="number" min="0" value="0" />
+      </label>
+      <button id="stStartBtn" class="btn">DL stories</button>
+      <button id="stStopBtn" class="btn" disabled>Stop</button>
+      <div id="stStatus" class="status-text">Idle.</div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Personal IG Archiver",
+  "version": "1.0.0",
+  "description": "Slowly scroll and save visible media from an open Instagram profile.",
+  "permissions": ["activeTab", "downloads", "scripting", "storage"],
+  "host_permissions": ["https://*.instagram.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
