@@ -35,4 +35,3 @@ A Manifest V3 browser extension for archiving media and metadata from an open In
 ## Notes & Disclaimer
 - **Folder placement:** Do not store unpacked extension source files inside Chrome's internal `Extensions` directory, as browser maintenance can remove unregistered folders.
 - **Terms & rate limits:** Use responsibly for personal backups; automated scraping or rapid requests can trigger rate limits or account restrictions.
-- **License:** Add your preferred license (for example, MIT) before publishing.
