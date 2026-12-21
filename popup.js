@@ -251,4 +251,4 @@ chrome.runtime.onMessage.addListener((msg) => {
   } else if (msg.type === "DONE") {
     updateUI(false, `Done! Queued ${msg.count} items across ${msg.postsProcessed} posts for @${msg.username}.`);
   }
-// });
+});
